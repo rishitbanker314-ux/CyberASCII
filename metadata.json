@@ -1,0 +1,8 @@
+{
+  "name": "CyberASCII",
+  "description": "Real-time cyberpunk ASCII art camera with multiple visual modes.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
